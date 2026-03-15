@@ -14,6 +14,22 @@ const Navbar = () => {
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
+  // Auto-highlight nav link based on scroll position
+  useEffect(() => {
+    const sectionIds = ['about', 'education', 'skills', 'projects', 'feedback', 'contact']
+    const onScroll = () => {
+      const y = window.scrollY + 140
+      let current = ''
+      for (const id of sectionIds) {
+        const el = document.getElementById(id)
+        if (el && el.offsetTop <= y) current = id
+      }
+      setActive(current)
+    }
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
+
   const scrollTo = (id: string) => {
     setActive(id)
     setOpen(false)
@@ -61,6 +77,14 @@ const Navbar = () => {
             </button>
           ))}
           <a
+            href="/CV.pdf"
+            download="Ahmed_Hassan_Gondal_CV.pdf"
+            className="flex items-center gap-1.5 px-4 py-2 text-sm font-semibold border border-indigo-500/40 text-indigo-300 rounded-lg hover:bg-indigo-500/10 transition-all duration-200 hover:scale-105"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Résumé
+          </a>
+          <a
             href="mailto:gondalahmed135@gmail.com"
             className="px-4 py-2 text-sm font-semibold bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg transition-all duration-200 hover:scale-105 hover:shadow-lg hover:shadow-indigo-500/20"
           >
@@ -98,6 +122,13 @@ const Navbar = () => {
                   {link.title}
                 </button>
               ))}
+              <a
+                href="/CV.pdf"
+                download="Ahmed_Hassan_Gondal_CV.pdf"
+                className="w-fit flex items-center gap-1.5 px-4 py-2 text-sm font-semibold border border-indigo-500/40 text-indigo-300 rounded-lg"
+              >
+                Résumé
+              </a>
               <a
                 href="mailto:gondalahmed135@gmail.com"
                 className="w-fit px-4 py-2 text-sm font-semibold bg-indigo-600 text-white rounded-lg"

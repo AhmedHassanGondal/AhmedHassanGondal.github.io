@@ -10,8 +10,10 @@ export const personalInfo = {
 
 export const navLinks = [
   { id: 'about', title: 'About' },
+  { id: 'education', title: 'Education' },
   { id: 'skills', title: 'Skills' },
   { id: 'projects', title: 'Projects' },
+  { id: 'feedback', title: 'Feedback' },
   { id: 'contact', title: 'Contact' },
 ]
 

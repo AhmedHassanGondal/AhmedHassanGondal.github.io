@@ -123,6 +123,15 @@ const Contact = () => {
                 Send an Email
               </a>
               <a
+                href={personalInfo.linkedin}
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center justify-center gap-2 w-full px-5 py-3 border border-indigo-500/30 text-indigo-300 font-semibold rounded-xl hover:bg-indigo-500/10 hover:border-indigo-400/40 transition-all duration-200 hover:scale-[1.02] text-sm"
+              >
+                <FiLinkedin size={16} />
+                Connect on LinkedIn
+              </a>
+              <a
                 href={personalInfo.github}
                 target="_blank"
                 rel="noreferrer"

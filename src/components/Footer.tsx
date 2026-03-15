@@ -1,4 +1,4 @@
-import { FiGithub, FiLinkedin, FiMail } from 'react-icons/fi'
+import { FiGithub, FiLinkedin, FiMail, FiDownload } from 'react-icons/fi'
 import { personalInfo } from '../data'
 
 const Footer = () => {
@@ -12,6 +12,15 @@ const Footer = () => {
         </p>
 
         <div className="flex items-center gap-5">
+          <a
+            href="/CV.pdf"
+            download="Ahmed_Hassan_Gondal_CV.pdf"
+            className="flex items-center gap-1.5 text-gray-600 hover:text-indigo-400 transition-colors text-xs font-medium"
+            aria-label="Download CV"
+          >
+            <FiDownload size={14} />
+            <span>CV</span>
+          </a>
           <a
             href={personalInfo.github}
             target="_blank"
