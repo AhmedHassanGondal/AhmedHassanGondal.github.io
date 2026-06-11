@@ -94,7 +94,7 @@ export const projects: Project[] = [
     description:
       'Robustness analysis of object recognition models under real-world image degradations. Benchmarked DL models against blur, noise, and lighting variations using the Mini CURE-OR dataset.',
     tech: ['Python', 'OpenCV', 'TensorFlow', 'Jupyter'],
-    github: 'https://github.com/AhmedHassanGondal/MiniCURE-OR-RobustVision',
+    github: 'https://github.com/AhmedHassanGondal/minicure-or-robust-vision',
     date: 'Dec 2025',
     category: 'Computer Vision',
     featured: true,
